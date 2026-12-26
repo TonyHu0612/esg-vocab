@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25947E"/>
+      <stop offset="100%" stop-color="#0F5346"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="408" cy="104" r="64" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="96" cy="420" r="88" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="256" y="252" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="146" font-weight="800" fill="#ffffff" letter-spacing="4">ESG</text>
+  <rect x="140" y="294" width="232" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+  <text x="256" y="362" text-anchor="middle" font-family="-apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="52" font-weight="700" fill="#E3F5F0" letter-spacing="6">随身词卡</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "name": "ESG 常用词汇 · 随身词卡",
+  "short_name": "ESG词卡",
+  "description": "2025 ESG常用词汇手册移动端背单词工具，支持间隔重复闪卡、碎片自测、重点词筛选与离线使用。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F7F4",
+  "theme_color": "#1B7A68",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
